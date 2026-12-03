@@ -1,0 +1,86 @@
+{
+  "project_info": {
+    "project_number": "218383771818",
+    "project_id": "gen-lang-client-0938365800",
+    "storage_bucket": "gen-lang-client-0938365800.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:218383771818:android:1cab8beaf9fe08158fc8d3",
+        "android_client_info": {
+          "package_name": "com.aistudio.banglatranslate.xkqpmz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaESmjoXXCzMYHjT4ETLWnrV1cXHApPVE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:218383771818:android:d58f1fbec8d75a4b8fc8d3",
+        "android_client_info": {
+          "package_name": "com.aistudio.banglatranslator.kmpqzx"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaESmjoXXCzMYHjT4ETLWnrV1cXHApPVE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:218383771818:android:fd38112876c500478fc8d3",
+        "android_client_info": {
+          "package_name": "com.aistudio.bengalitranslator.xkvmpq"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaESmjoXXCzMYHjT4ETLWnrV1cXHApPVE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:218383771818:android:3d3acda7cd2293af8fc8d3",
+        "android_client_info": {
+          "package_name": "com.aistudio.garolyngngam.krmvxq"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaESmjoXXCzMYHjT4ETLWnrV1cXHApPVE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

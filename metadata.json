@@ -1,0 +1,6 @@
+{
+  "name": "Translator Studio",
+  "description": "Garo (A·chik) and Lyngngam translator with live voice transcription, text-to-speech playback, camera OCR scanner, interactive regional map, and local history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
